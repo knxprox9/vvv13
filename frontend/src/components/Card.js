@@ -452,6 +452,21 @@ const UiverseWrapper = styled.div`
 
   & .title {
     color: aliceblue;
+    font-weight: 600;
+    text-shadow: 
+      0 1px 2px rgba(0, 0, 0, 0.3),
+      0 0 8px rgba(255, 255, 255, 0.3);
+    transition: all 0.3s ease;
+    position: relative;
+  }
+
+  & .description:hover .title {
+    color: #ffffff;
+    text-shadow: 
+      0 1px 3px rgba(0, 0, 0, 0.4),
+      0 0 12px rgba(255, 255, 255, 0.5),
+      0 0 20px rgba(0, 185, 255, 0.3);
+    transform: scale(1.05);
   }
 
   & .inner-card {
