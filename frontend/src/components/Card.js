@@ -423,20 +423,8 @@ const UiverseWrapper = styled.div`
   }
 
   & .description:hover {
-    transform: perspective(200px) translateX(8px) translateY(-2px) rotateX(5deg) rotateY(5deg) scale(1.02);
-    background: linear-gradient(135deg, 
-      rgba(20, 64, 118, 0.95) 0%,
-      rgba(0, 185, 255, 0.8) 30%,
-      rgba(30, 80, 140, 0.9) 70%, 
-      rgba(20, 64, 118, 0.95) 100%);
-    box-shadow: 
-      0 12px 40px rgba(20, 64, 118, 0.4),
-      0 8px 24px rgba(0, 185, 255, 0.2),
-      0 4px 16px rgba(0, 0, 0, 0.15),
-      inset 0 1px 0 rgba(255, 255, 255, 0.2),
-      inset 0 -1px 0 rgba(0, 0, 0, 0.1);
-    border: 1px solid rgba(255, 255, 255, 0.3);
-    backdrop-filter: blur(20px) saturate(200%);
+    transform: perspective(100px) translateX(7px) rotateX(3deg) rotateY(3deg) scale(1);
+    box-shadow: none;
   }
 
   & .description::before {
