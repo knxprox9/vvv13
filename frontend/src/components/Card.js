@@ -425,8 +425,7 @@ const UiverseWrapper = styled.div`
 
   & .description:hover {
     transform: perspective(100px) translateX(7px) rotateX(3deg) rotateY(3deg) scale(1);
-    box-shadow: 0 6px 18px rgba(20, 64, 118, 0.35);
-    background-color: rgba(20, 64, 118, 0.9);
+    box-shadow: none;
   }
 
   & .title {
