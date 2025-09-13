@@ -435,7 +435,9 @@ const UiverseWrapper = styled.div`
       rgba(20, 64, 118, 0.95) 0%, 
       rgba(25, 70, 130, 0.9) 50%, 
       rgba(20, 64, 118, 0.95) 100%);
-    box-shadow: 0 4px 15px rgba(20, 64, 118, 0.3);
+    box-shadow: 0 4px 15px rgba(20, 64, 118, 0.3),
+                inset 0 1px 0 rgba(255, 255, 255, 0.15), 
+                inset 0 -1px 0 rgba(0, 0, 0, 0.15);
     border: 1px solid rgba(255, 255, 255, 0.25);
   }
 
