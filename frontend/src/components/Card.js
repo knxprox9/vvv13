@@ -450,7 +450,41 @@ const UiverseWrapper = styled.div`
     backdrop-filter: blur(20px) saturate(200%);
   }
 
-  & .title {
+  & .description::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, 
+      transparent, 
+      rgba(255, 255, 255, 0.2), 
+      transparent);
+    transition: left 0.6s ease;
+    border-radius: inherit;
+  }
+
+  & .description:hover::before {
+    left: 100%;
+  }
+
+  & .description::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: linear-gradient(45deg, 
+      transparent 30%, 
+      rgba(255, 255, 255, 0.1) 50%, 
+      transparent 70%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+
+  & .description:hover::after {
+    opacity: 1;
+  }
     color: aliceblue;
     font-weight: 600;
     text-shadow: 
