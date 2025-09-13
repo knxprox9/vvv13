@@ -396,6 +396,10 @@ const UiverseWrapper = styled.div`
     padding: 0; /* override outer .card padding to avoid extra height */
   }
 
+  & .card:hover {
+    transform: scale(1.03);
+  }
+
   & .img-container {
     display: grid;
     border-radius: .5rem 2rem;
