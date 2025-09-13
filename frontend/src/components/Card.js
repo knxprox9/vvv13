@@ -415,7 +415,7 @@ const UiverseWrapper = styled.div`
     text-align: start;
     padding: .2rem 1em;
     width: 96%;
-    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
     text-overflow: ellipsis;
     white-space: nowrap;
     backdrop-filter: blur(.1rem);
