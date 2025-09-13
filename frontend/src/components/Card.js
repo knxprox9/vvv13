@@ -418,7 +418,7 @@ const UiverseWrapper = styled.div`
     text-overflow: ellipsis;
     white-space: nowrap;
     backdrop-filter: blur(.1rem);
-    background-color: rgba(0, 0, 0, 0.2);
+    background-color: rgba(20, 64, 118, 0.8);
     border-radius: .5rem 2rem;
   }
 
