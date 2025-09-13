@@ -419,7 +419,10 @@ const UiverseWrapper = styled.div`
     text-overflow: ellipsis;
     white-space: nowrap;
     backdrop-filter: blur(.1rem);
-    background-color: rgba(20, 64, 118, 0.8);
+    background: linear-gradient(135deg, 
+      rgba(20, 64, 118, 0.85) 0%, 
+      rgba(25, 70, 130, 0.8) 50%, 
+      rgba(20, 64, 118, 0.85) 100%);
     border-radius: .5rem 2rem;
   }
 
