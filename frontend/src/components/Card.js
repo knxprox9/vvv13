@@ -425,6 +425,8 @@ const UiverseWrapper = styled.div`
       rgba(20, 64, 118, 0.85) 100%);
     border-radius: .5rem 2rem;
     border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1), 
+                inset 0 -1px 0 rgba(0, 0, 0, 0.1);
   }
 
   & .description:hover {
