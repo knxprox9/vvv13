@@ -425,27 +425,6 @@ const UiverseWrapper = styled.div`
       rgba(20, 64, 118, 0.85) 100%);
     border-radius: .5rem 2rem;
     border: 1px solid rgba(255, 255, 255, 0.15);
-    overflow: hidden;
-    position: relative;
-  }
-
-  & .description::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: -100%;
-    width: 100%;
-    height: 100%;
-    background: linear-gradient(90deg, 
-      transparent, 
-      rgba(255, 255, 255, 0.1), 
-      transparent);
-    transition: left 0.6s ease;
-    border-radius: inherit;
-  }
-
-  & .description:hover::before {
-    left: 100%;
   }
 
   & .description:hover {
