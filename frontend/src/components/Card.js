@@ -397,8 +397,8 @@ const UiverseWrapper = styled.div`
   }
 
   & .card:hover {
-    transform: scale(1.03) translateY(-2px);
-    box-shadow: 0px 20px 30px -5px rgba(0, 0, 0, 0.6);
+    transform: scale(1.015) translateY(-1px);
+    box-shadow: 0px 18px 25px -5px rgba(0, 0, 0, 0.5);
   }
 
   & .img-container {
