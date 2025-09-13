@@ -428,7 +428,7 @@ const UiverseWrapper = styled.div`
   }
 
   & .title {
-    color: #00b9ff;
+    color: aliceblue;
   }
 
   & .inner-card {
