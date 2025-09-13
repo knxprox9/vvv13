@@ -415,7 +415,7 @@ const UiverseWrapper = styled.div`
     text-align: start;
     padding: .2rem 1em;
     width: 96%;
-    transition: all 0.25s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
     text-overflow: ellipsis;
     white-space: nowrap;
     backdrop-filter: blur(.1rem);
@@ -425,18 +425,6 @@ const UiverseWrapper = styled.div`
       rgba(20, 64, 118, 0.85) 100%);
     border-radius: .5rem 2rem;
     border: 1px solid rgba(255, 255, 255, 0.15);
-    animation: breathe 4s ease-in-out infinite;
-  }
-
-  @keyframes breathe {
-    0%, 100% { 
-      transform: scale(1);
-      opacity: 0.95;
-    }
-    50% { 
-      transform: scale(1.008);
-      opacity: 1;
-    }
   }
 
   & .description:hover {
