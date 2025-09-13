@@ -389,7 +389,7 @@ const UiverseWrapper = styled.div`
   & .card {
     width: 220px;
     height: min-content;
-    transition: all .3s;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
     position: relative;
     border-radius: .5rem 2rem;
     box-shadow: 0px 15px 20px -5px rgba(0, 0, 0, 0.5);
@@ -397,7 +397,8 @@ const UiverseWrapper = styled.div`
   }
 
   & .card:hover {
-    transform: scale(1.03);
+    transform: scale(1.03) translateY(-2px);
+    box-shadow: 0px 20px 30px -5px rgba(0, 0, 0, 0.6);
   }
 
   & .img-container {
