@@ -414,12 +414,23 @@ const UiverseWrapper = styled.div`
     text-align: start;
     padding: .2rem 1em;
     width: 96%;
-    transition: all 0.5s ease;
+    transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
     text-overflow: ellipsis;
     white-space: nowrap;
-    backdrop-filter: blur(.1rem);
-    background-color: rgba(20, 64, 118, 0.8);
+    backdrop-filter: blur(15px) saturate(180%);
+    background: linear-gradient(135deg, 
+      rgba(20, 64, 118, 0.9) 0%,
+      rgba(30, 80, 140, 0.85) 50%, 
+      rgba(20, 64, 118, 0.9) 100%);
     border-radius: .5rem 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 
+      0 8px 32px rgba(20, 64, 118, 0.3),
+      0 4px 16px rgba(0, 0, 0, 0.1),
+      inset 0 1px 0 rgba(255, 255, 255, 0.1),
+      inset 0 -1px 0 rgba(0, 0, 0, 0.1);
+    position: relative;
+    overflow: hidden;
   }
 
   & .description:hover {
