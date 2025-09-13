@@ -428,7 +428,10 @@ const UiverseWrapper = styled.div`
 
   & .description:hover {
     transform: perspective(120px) translateX(8px) translateY(-1px) rotateX(4deg) rotateY(4deg) scale(1.02);
-    background-color: rgba(20, 64, 118, 0.9);
+    background: linear-gradient(135deg, 
+      rgba(20, 64, 118, 0.95) 0%, 
+      rgba(25, 70, 130, 0.9) 50%, 
+      rgba(20, 64, 118, 0.95) 100%);
     box-shadow: 0 4px 15px rgba(20, 64, 118, 0.3);
   }
 
